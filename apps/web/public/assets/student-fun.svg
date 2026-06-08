@@ -1,0 +1,11 @@
+<svg width="540" height="360" viewBox="0 0 540 360" xmlns="http://www.w3.org/2000/svg">
+  <rect width="540" height="360" fill="#eaf8ff"/>
+  <circle cx="150" cy="130" r="62" fill="#ffd188"/>
+  <circle cx="390" cy="130" r="62" fill="#ffd188"/>
+  <rect x="95" y="200" width="110" height="90" rx="22" fill="#ff8f5a"/>
+  <rect x="335" y="200" width="110" height="90" rx="22" fill="#3cb7a4"/>
+  <text x="152" y="128" font-family="Segoe UI" font-size="16" fill="#5f4520">Student</text>
+  <text x="389" y="128" font-family="Segoe UI" font-size="16" fill="#5f4520">Profile</text>
+  <text x="135" y="250" font-family="Segoe UI" font-size="18" fill="#fff">Age + Class</text>
+  <text x="356" y="250" font-family="Segoe UI" font-size="18" fill="#fff">Recommendations</text>
+</svg>

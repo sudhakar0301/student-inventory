@@ -1,0 +1,19 @@
+{
+    "name": "student-commerce-platform",
+    "private": true,
+    "version": "0.1.0",
+    "workspaces": [
+        "apps/*",
+        "packages/*"
+    ],
+    "scripts": {
+        "dev": "concurrently \"npm run dev:api\" \"npm run dev:web\"",
+        "dev:web": "npm run dev -w @student-commerce/web",
+        "dev:api": "npm run dev -w @student-commerce/api",
+        "build": "npm run build -w @student-commerce/web",
+        "start": "npm run start -w @student-commerce/api"
+    },
+    "devDependencies": {
+        "concurrently": "^9.2.1"
+    }
+}

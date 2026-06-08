@@ -1,0 +1,22 @@
+{
+    "version": "v1",
+    "basePath": "/api/v1",
+    "resources": [
+        "auth",
+        "customers",
+        "students",
+        "products",
+        "cart",
+        "checkout",
+        "payments",
+        "orders",
+        "invoices",
+        "vendors",
+        "inhouse-orders"
+    ],
+    "mobileCompatibility": {
+        "android": true,
+        "ios": true,
+        "notes": "Use same REST API contract for React Native clients."
+    }
+}

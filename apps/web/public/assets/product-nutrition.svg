@@ -1,0 +1,7 @@
+<svg width="600" height="420" viewBox="0 0 600 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="420" fill="#f9f4e8"/>
+  <rect x="210" y="70" width="180" height="290" rx="28" fill="#fff" stroke="#d6ae43" stroke-width="10"/>
+  <circle cx="300" cy="170" r="52" fill="#ffdd8a"/>
+  <path d="M280 150h40v40h-40z" fill="#b98f27"/>
+  <text x="240" y="280" font-family="Segoe UI" font-size="28" fill="#7a5b18">NUTRI+</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg width="1200" height="520" viewBox="0 0 1200 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff8e6" />
+      <stop offset="100%" stop-color="#f3dca0" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="520" fill="url(#bg)" />
+  <circle cx="180" cy="120" r="70" fill="#e8c76e" opacity="0.45"/>
+  <circle cx="1020" cy="430" r="90" fill="#d6ae43" opacity="0.35"/>
+  <rect x="120" y="250" width="260" height="180" rx="18" fill="#fff" opacity="0.9"/>
+  <rect x="430" y="180" width="320" height="250" rx="20" fill="#fff" opacity="0.92"/>
+  <rect x="800" y="230" width="260" height="180" rx="18" fill="#fff" opacity="0.9"/>
+  <text x="160" y="330" font-family="Segoe UI" font-size="32" fill="#7a5b18">Shop Smart</text>
+  <text x="160" y="370" font-family="Segoe UI" font-size="24" fill="#7a5b18">for every student</text>
+  <text x="470" y="280" font-family="Segoe UI" font-size="38" fill="#7a5b18">Student Commerce</text>
+  <text x="470" y="325" font-family="Segoe UI" font-size="24" fill="#7a5b18">Profiles + Recommendations + Orders</text>
+</svg>

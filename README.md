@@ -370,7 +370,7 @@ This project is prepared for single-service deployment where Node serves both AP
 1. Push this repository to GitHub.
 2. In Render, create a new Blueprint (or Web Service) from the repository.
 3. Use these commands if asked manually:
-  - Build: npm install ; npm run build
+  - Build: npm install --include=dev ; npm run build
   - Start: npm start
 4. After deployment, use one URL:
   - Frontend: /
